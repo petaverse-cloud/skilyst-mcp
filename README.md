@@ -41,7 +41,8 @@ X-Api-Secret: <secret key>
 
 ```bash
 claude mcp add --transport http skilyst https://mcp.skilyst.ai/mcp \
-  --header "X-Api-Key: $SKILYST_API_KEY" --header "X-Api-Secret: $SKILYST_API_SECRET"
+  --header "X-Api-Key: $SKILYST_API_KEY" \
+  --header "X-Api-Secret: $SKILYST_API_SECRET"
 ```
 
 **mcp.json** (Cursor, VS Code, etc.)
