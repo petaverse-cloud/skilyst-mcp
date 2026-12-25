@@ -1,5 +1,7 @@
 # Skilyst MCP
 
+[![Skilyst MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/ai.skilyst/skilyst/badges/score.svg)](https://glama.ai/mcp/connectors/ai.skilyst/skilyst)
+
 **Skilyst** is a registry of agent skills — evaluated as they go, with real run results, one click from running on the cloud.
 
 This repository is the public documentation stub for the hosted **Skilyst MCP server**.
